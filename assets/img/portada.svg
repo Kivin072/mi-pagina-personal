@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Portada de un universo personal</title>
+  <desc id="desc">Ilustración abstracta de un planeta lavanda entre estrellas y montañas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#273052"/><stop offset="0.55" stop-color="#151c32"/><stop offset="1" stop-color="#0b1020"/></linearGradient>
+    <linearGradient id="planet" x1="0.15" y1="0" x2="0.85" y2="1"><stop stop-color="#f4f2ff"/><stop offset="0.38" stop-color="#b9b5ff"/><stop offset="1" stop-color="#6969a8"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#242c4c"/><stop offset="1" stop-color="#10162a"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#ff9ecb" stop-opacity=".25"/><stop offset="1" stop-color="#ff9ecb" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0v60" fill="none" stroke="#b9b5ff" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#grid)"/>
+  <circle cx="510" cy="370" r="330" fill="url(#halo)"/>
+  <g fill="#f4f2ff">
+    <circle cx="120" cy="150" r="3"/><circle cx="660" cy="110" r="4"/><circle cx="708" cy="590" r="3"/><circle cx="110" cy="555" r="2.5"/><circle cx="240" cy="90" r="2"/><circle cx="540" cy="690" r="2"/>
+  </g>
+  <g stroke="#79dfc7" stroke-width="4" stroke-linecap="round"><path d="M128 322v28m-14-14h28"/><path d="M664 488v24m-12-12h24"/></g>
+  <g stroke="#ff9ecb" stroke-width="4" stroke-linecap="round"><path d="M590 120v34m-17-17h34"/><path d="M198 645v26m-13-13h26"/></g>
+  <ellipse cx="410" cy="410" rx="310" ry="92" transform="rotate(-18 410 410)" fill="none" stroke="#ff9ecb" stroke-opacity=".45" stroke-width="3"/>
+  <circle cx="410" cy="390" r="218" fill="url(#planet)"/>
+  <path d="M232 330c118 28 250 4 355-65M221 423c140 34 276 15 384-49M255 520c108 12 206-6 287-51" fill="none" stroke="#535b91" stroke-opacity=".35" stroke-width="17" stroke-linecap="round"/>
+  <ellipse cx="410" cy="410" rx="310" ry="92" transform="rotate(-18 410 410)" fill="none" stroke="#f4f2ff" stroke-opacity=".65" stroke-width="3" stroke-dasharray="530 900"/>
+  <circle cx="137" cy="510" r="18" fill="#79dfc7"/>
+  <path d="M0 825 142 665l80 86 108-113 133 140 99-89 238 176v135H0Z" fill="url(#ground)"/>
+  <path d="m0 885 188-110 89 64 164-97 149 100 210-66v224H0Z" fill="#0d1326"/>
+  <path d="M0 826 142 665l80 86 108-113 133 140 99-89" fill="none" stroke="#79dfc7" stroke-opacity=".22" stroke-width="3"/>
+  <g transform="translate(400 875)" text-anchor="middle" font-family="Arial, sans-serif">
+    <text y="0" fill="#f4f2ff" font-size="28" font-weight="700" letter-spacing="8">TU IMAGEN</text>
+    <text y="36" fill="#abb5cf" font-size="16" letter-spacing="3">TU PROPIO UNIVERSO</text>
+  </g>
+</svg>

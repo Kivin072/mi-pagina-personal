@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+  <title id="t">Espacio para tu título favorito</title>
+  <desc id="d">Ilustración abstracta con montañas y un cielo lavanda para las tarjetas de entretenimiento.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2b2a55"/><stop offset="0.6" stop-color="#6a4f86"/><stop offset="1" stop-color="#c07d92"/></linearGradient>
+    <radialGradient id="moon"><stop stop-color="#f4f2ff" stop-opacity=".85"/><stop offset="1" stop-color="#f4f2ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="600" cy="150" r="160" fill="url(#moon)"/>
+  <circle cx="600" cy="150" r="62" fill="#f4f2ff" opacity=".9"/>
+  <g fill="#f4f2ff" opacity=".7">
+    <circle cx="120" cy="90" r="2.5"/><circle cx="250" cy="60" r="2"/><circle cx="380" cy="120" r="3"/><circle cx="710" cy="80" r="2"/>
+  </g>
+  <path d="M0 360 150 210l95 105 90-75 130 130 120-118 215 108v140H0Z" fill="#3b3f6b"/>
+  <path d="M0 420 170 320l90 85 150-90 100 80 105-62 185 95v72H0Z" fill="#20264a"/>
+  <g fill="#f4f2ff" font-family="Arial, sans-serif">
+    <text x="55" y="90" font-size="26" letter-spacing="6">TU IMAGEN</text>
+  </g>
+</svg>

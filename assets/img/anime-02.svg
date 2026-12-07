@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Islas flotantes imaginarias</title><desc id="desc">Islas verdes flotan sobre un cielo turquesa y nubes suaves.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#3b7187"/><stop offset="1" stop-color="#a5d7cb"/></linearGradient><linearGradient id="rock" x2="0" y2="1"><stop stop-color="#4b5871"/><stop offset="1" stop-color="#202945"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="655" cy="90" r="55" fill="#f4f2ff" opacity=".75"/>
+  <g fill="#f4f2ff" opacity=".32"><ellipse cx="120" cy="120" rx="110" ry="34"/><ellipse cx="225" cy="140" rx="120" ry="42"/><ellipse cx="615" cy="310" rx="160" ry="45"/><ellipse cx="55" cy="380" rx="145" ry="42"/></g>
+  <g transform="translate(165 105)"><path d="M0 105c90-70 225-64 310 0-45 26-65 94-114 152l-44 65-42-81C75 195 52 146 0 105Z" fill="url(#rock)"/><path d="M0 105c80-73 226-72 310 0-83 35-217 38-310 0Z" fill="#79bba5"/><path d="M44 88c42-54 81-45 98 3m53 5c22-78 67-74 83-4" fill="#4d8c7e"/><path d="M83 91V34m-25 25 25-44 27 44Z" fill="#315d5c" stroke="#315d5c" stroke-width="9"/><path d="M232 91V22m-30 32 30-51 33 51Z" fill="#315d5c" stroke="#315d5c" stroke-width="9"/><path d="M144 151v102" stroke="#b9e7e0" stroke-width="7" opacity=".75"/></g>
+  <g transform="translate(585 245) scale(.55)"><path d="M0 105c90-70 225-64 310 0-45 26-65 94-114 152l-44 65-42-81C75 195 52 146 0 105Z" fill="url(#rock)"/><path d="M0 105c80-73 226-72 310 0-83 35-217 38-310 0Z" fill="#79bba5"/></g>
+  <g fill="none" stroke="#253c55" stroke-width="4" stroke-linecap="round"><path d="M90 225q18-18 36 0 18-18 36 0M570 130q14-14 28 0 14-14 28 0"/></g>
+  <path d="M0 455c180-55 297-35 420-3 150 38 257 21 380-18v66H0Z" fill="#e0eee8" opacity=".38"/>
+</svg>

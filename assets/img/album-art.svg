@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-labelledby="t d">
+  <title id="t">Portada de álbum editable</title>
+  <desc id="d">Ilustración abstracta con tonos lavanda, rosa y menta para el disco que aparece junto al vinilo.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e691bd"/><stop offset="0.55" stop-color="#7876ba"/><stop offset="1" stop-color="#3f8e94"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#f4f2ff" stop-opacity=".45"/><stop offset="1" stop-color="#f4f2ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="290" r="250" fill="url(#glow)"/>
+  <g fill="none" stroke="#f4f2ff" stroke-opacity=".45" stroke-width="3">
+    <circle cx="300" cy="300" r="190"/><circle cx="300" cy="300" r="140"/><circle cx="300" cy="300" r="90"/>
+  </g>
+  <g stroke="#f4f2ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".9">
+    <path d="M258 210v130"/><path d="M258 210l92-18v128"/><circle cx="240" cy="348" r="18"/><circle cx="332" cy="330" r="18"/>
+  </g>
+  <g fill="#f4f2ff" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="300" y="545" font-size="26" letter-spacing="6">TU PORTADA</text>
+  </g>
+</svg>

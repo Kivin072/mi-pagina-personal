@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Atardecer sobre montañas imaginarias</title><desc id="desc">Un sol lavanda se oculta entre montañas geométricas y un camino luminoso.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#302d57"/><stop offset=".65" stop-color="#a06086"/><stop offset="1" stop-color="#f0a78e"/></linearGradient><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#f4f2ff"/><stop offset="1" stop-color="#ffb0c9"/></linearGradient><linearGradient id="path" x2="0" y2="1"><stop stop-color="#ffcfdd" stop-opacity=".15"/><stop offset="1" stop-color="#ffcfdd" stop-opacity=".75"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="410" cy="210" r="116" fill="url(#sun)"/>
+  <g stroke="#9b6788" stroke-width="8" opacity=".28"><path d="M302 185h216M298 218h224M310 252h200"/></g>
+  <g fill="#f4f2ff" opacity=".65"><circle cx="95" cy="70" r="2"/><circle cx="230" cy="105" r="2.5"/><circle cx="680" cy="82" r="2"/><circle cx="738" cy="175" r="3"/></g>
+  <path d="M0 330 155 172l95 114 88-72 130 137 120-126 212 140v135H0Z" fill="#444568"/>
+  <path d="m155 172 32 116-32-23-35 14Zm433 53 47 89-47-27-39 15Z" fill="#b9b5ff" opacity=".35"/>
+  <path d="M0 375 170 266l90 92 147-93 99 84 105-65 189 105v111H0Z" fill="#252d4c"/>
+  <path d="M0 425 145 342l122 80 117-61 118 48 118-52 180 82v61H0Z" fill="#141b33"/>
+  <path d="m396 350-68 150h210L435 350Z" fill="url(#path)"/>
+  <path d="M418 362 400 500" stroke="#ffe2ec" stroke-width="3" opacity=".7"/>
+  <g fill="#0b1020"><path d="M112 370h8v130h-8zm-33 30 38-72 38 72Zm-12 41 50-85 50 85Z"/><path d="M677 352h8v148h-8zm-36 40 41-80 41 80Zm-11 46 52-92 52 92Z"/></g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Ciudad nocturna imaginaria</title><desc id="desc">Una luna rosa ilumina una ciudad y una puerta torii.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#27254b"/><stop offset="1" stop-color="#805878"/></linearGradient><linearGradient id="moon" x2="1" y2="1"><stop stop-color="#ffe4ef"/><stop offset="1" stop-color="#ff9ecb"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="570" cy="155" r="108" fill="url(#moon)"/>
+  <circle cx="532" cy="125" r="17" fill="#ba789c" opacity=".18"/><circle cx="610" cy="184" r="28" fill="#ba789c" opacity=".14"/>
+  <g fill="#f4f2ff" opacity=".8"><circle cx="92" cy="78" r="2"/><circle cx="270" cy="53" r="3"/><circle cx="385" cy="122" r="2"/><circle cx="733" cy="52" r="2"/></g>
+  <path d="M0 310 110 245l85 65 105-90 110 90 95-60 95 65 100-85 100 75v195H0Z" fill="#303453" opacity=".72"/>
+  <g fill="#171d35"><path d="M0 280h105v220H0zM115 330h95v170h-95zM216 265h120v235H216zM350 350h85v150h-85zM630 290h170v210H630z"/></g>
+  <g fill="#ffcfdf" opacity=".65"><path d="M28 315h16v10H28zm42 0h16v10H70zm-42 34h16v10H28zm160-50h18v11h-18zm46 0h18v11h-18zm0 39h18v11h-18zm433-15h18v11h-18zm48 0h18v11h-18z"/></g>
+  <g fill="#10162a"><path d="M430 230h22v270h-22zM555 230h22v270h-22z"/><path d="M397 225h214v20H397zM416 194h176v18H416z"/><path d="m390 182 114 23 114-23-16 36H406Z"/></g>
+  <path d="M0 458c180-28 312-19 453 5 134 22 240 12 347-6v43H0Z" fill="#0b1020"/>
+  <path d="M450 265h106" stroke="#ff9ecb" stroke-opacity=".55" stroke-width="3"/>
+</svg>
